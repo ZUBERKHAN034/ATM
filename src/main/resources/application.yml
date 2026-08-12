@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: atm
+  main:
+    banner-mode: off
+
+logging:
+  level:
+    root: WARN
+    com.atm: ${LOG_LEVEL:WARN}
+  pattern:
+    console:
